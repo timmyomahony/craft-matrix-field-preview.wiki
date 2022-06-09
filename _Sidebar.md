@@ -1,5 +1,0 @@
-- [Overview]()
-- [Installation]()
-- [Configuration]()
-- [Usage]()
-- [Integrations]()
